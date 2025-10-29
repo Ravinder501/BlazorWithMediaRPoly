@@ -1,0 +1,92 @@
+﻿
+.note-form {
+}
+
+.note-list {
+    margin-top: 2rem;
+}
+
+.note-card {
+    margin-bottom: 1.5rem;
+    border: 1.5px solid #eaeaea;
+    border-radius: 8px;
+}
+
+.note-card-body {
+    padding: 1rem;
+}
+
+.note-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.note-title {
+    font-weight: bold;
+}
+
+.note-priority {
+    margin-left: 0.5rem;
+    display: inline-block;
+    padding: 0.35em 0.65em;
+    font-size: 0.75em;
+    font-weight: 700;
+    line-height: 1;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: baseline;
+    border-radius: 0.375rem;
+    color: #fff;
+}
+
+.priority-high {
+    background-color: #dc3545;
+}
+
+.priority-medium {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.note-date {
+    color: #6c757d;
+}
+
+.priority-low {
+    background-color: #198754;
+    color: #fff;
+}
+
+.priority-border-high {
+    border: 1px solid #dc3545;
+}
+
+.priority-border-medium {
+    border: 1px solid #ffc107;
+}
+
+.priority-border-low {
+    border: 1px solid #198754;
+}
+
+.priority-border-default {
+    border: 1px solid #6c757d;
+}
+
+priority-border-high
+
+
+.note-actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.note-edit-form {
+    margin-top: 1rem;
+}
+
+.note-edit-row {
+    display: flex;
+    gap: 1rem;
+}
